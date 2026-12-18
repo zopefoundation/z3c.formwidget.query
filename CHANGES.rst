@@ -4,7 +4,11 @@ Changelog
 3.1 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Move package metadata from setup.py to pyproject.toml.
+
+- Add support for Python 3.14, 3.15.
+
+- Drop support for Python 3.10, 3.9.
 
 
 3.0 (2025-04-14)
